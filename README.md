@@ -41,6 +41,17 @@ Finds your place across anime, manga and novels, with a cited source, a marked e
 
 <p align="center">·&ensp;·&ensp;·&ensp;◉&ensp;·&ensp;·&ensp;·</p>
 
+### So far
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="400" alt="My GitHub numbers, refreshed daily">
+</picture>
+</p>
+
+<p align="center">·&ensp;·&ensp;·&ensp;◉&ensp;·&ensp;·&ensp;·</p>
+
 ### Along the way
 
 **Mercedes-Benz R&D India** · agentic AI for the vehicle, until June 2026<br>
